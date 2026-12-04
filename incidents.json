@@ -2,8 +2,36 @@
  "name": "AI WILL DESTROY: sourced AI agent incidents",
  "license": "CC BY 4.0",
  "source": "https://aiwilldestroy.com/signals/",
- "updated": "2026-11-26",
+ "updated": "2026-12-05",
  "incidents": [
+  {
+   "date": "2026-11-30",
+   "slug": "uk-dwp-cyberattack-ai-enabled",
+   "title": "DWP cyber attack was AI-enabled, UK PM Burnham says",
+   "headline": "UK government says the cyberattack on the Department for Work and Pensions was enabled by AI tools",
+   "progress_delta": "+0.30%",
+   "url": "https://aiwilldestroy.com/signals/uk-dwp-cyberattack-ai-enabled/",
+   "entry_type": "not_disclosed",
+   "entry_point": "Investigators are still working out how the attackers got in.",
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+    },
+    {
+     "name": "ITV News",
+     "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says"
+    },
+    {
+     "name": "The Register",
+     "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+    }
+   ]
+  },
   {
    "date": "2026-11-24",
    "slug": "cia-hacked-unclassified-intelligence-system-artex-ai",
