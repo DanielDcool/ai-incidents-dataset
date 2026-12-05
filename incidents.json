@@ -2,7 +2,7 @@
  "name": "AI WILL DESTROY: sourced AI agent incidents",
  "license": "CC BY 4.0",
  "source": "https://aiwilldestroy.com/signals/",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "incidents": [
   {
    "date": "2026-11-30",
@@ -29,6 +29,10 @@
     {
      "name": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+    },
+    {
+     "name": "Benefits and Work (Dec 2: Universal Credit back online)",
+     "url": "https://benefitsandwork.co.uk/news/still-no-confirmation-of-safety-of-dwp-claimant-data"
     }
    ]
   },
